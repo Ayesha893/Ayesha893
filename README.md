@@ -1,10 +1,14 @@
 Hi, I'm Ayesha Mehar 👋
 
-Front-End Developer | IT Graduate
+Front-End Developer | Master's in Information Technology
 
-I'm an IT graduate passionate about web development and creating responsive, user-friendly websites.
+I'm an IT graduate with a Master's degree in Information Technology and a passion for Front-End Development and Web Design.
 
-I enjoy turning ideas into functional web experiences and continuously improving my technical skills through practical projects.
+I enjoy building responsive, user-friendly websites and turning ideas into functional web experiences. I continuously work on improving my technical skills through practical projects and learning.
+
+🎓 Education
+
+Master's in Information Technology (MIT)
 
 💻 Technical Skills
 
@@ -12,7 +16,7 @@ I enjoy turning ideas into functional web experiences and continuously improving
 - CSS3
 - JavaScript
 - Bootstrap
-- React.js (Learning)
+- React.js
 
 🚀 My Projects
 
@@ -24,14 +28,12 @@ I enjoy turning ideas into functional web experiences and continuously improving
 
 🌱 Currently Learning
 
-- Improving my JavaScript skills
-- Learning React.js
-- Exploring modern web development practices
+- Modern Front-End Development
 
 🎯 Career Goals
 
-I'm looking for opportunities to gain practical experience, collaborate on real-world projects, and grow as a Front-End Developer.
+I'm looking for opportunities to gain practical industry experience, contribute to real-world projects, collaborate with developers, and grow professionally as a Front-End Developer.
 
 🤝 Let's Connect
 
-I'm open to learning, collaboration, and professional opportunities.
+I'm open to learning opportunities, collaboration, and professional connections.
