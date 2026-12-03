@@ -1,16 +1,37 @@
-## Hi there 👋
+Hi, I'm Ayesha Mehar 👋
 
-<!--
-**Ayesha893/Ayesha893** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Front-End Developer | IT Graduate
 
-Here are some ideas to get you started:
+I'm an IT graduate passionate about web development and creating responsive, user-friendly websites.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning ideas into functional web experiences and continuously improving my technical skills through practical projects.
+
+💻 Technical Skills
+
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+- React.js (Learning)
+
+🚀 My Projects
+
+- To-Do List App
+- Weather App
+- Password Generator
+- Beyond Estimator
+- Restaurantly
+
+🌱 Currently Learning
+
+- Improving my JavaScript skills
+- Learning React.js
+- Exploring modern web development practices
+
+🎯 Career Goals
+
+I'm looking for opportunities to gain practical experience, collaborate on real-world projects, and grow as a Front-End Developer.
+
+🤝 Let's Connect
+
+I'm open to learning, collaboration, and professional opportunities.
