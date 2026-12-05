@@ -23,8 +23,8 @@ Master's in Information Technology (MIT)
 - To-Do List App
 - Weather App
 - Password Generator
-- Beyond Estimator
-- Restaurantly
+- Analog Clock
+- Coffee Hub
 
 🌱 Currently Learning
 
